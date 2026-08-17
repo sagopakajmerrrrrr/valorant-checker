@@ -1,7 +1,7 @@
 # valorant-checker
 # 🚀 Valorant Checker & AI Captcha Solver (Python Magic)
 
-# discord.gg/TraVbr8wM4
+# https://discord.gg/TraVbr8wM4
 
 An advanced tool that combines Valorant account checking with an AI-powered (Gemini API) Automatic Captcha Solver. 
 
